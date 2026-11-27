@@ -24,6 +24,6 @@ Project Atlas is a custom-designed, two-wheeled self-balancing robot. This proje
 
 ## Current Status
 *   **Phase 1:** Breadboard prototyping and base firmware structure - *Complete*
-*   **Phase 2:** Custom 4-layer PCB design and manufacturing - *In Progress (Awaiting Delivery)*
-*   **Phase 3:** Mechanical 3D printing and physical assembly - *In Progress (Awaiting Delivery)*
-*   **Phase 4:** PID tuning and control loop optimization - *Pending*
+*   **Phase 2:** Custom 4-layer PCB design and manufacturing - *Complete*
+*   **Phase 3:** Mechanical 3D printing and physical assembly - *Complete*
+*   **Phase 4:** PID tuning and control loop optimization - *Complete*
